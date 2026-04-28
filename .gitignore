@@ -1,0 +1,20 @@
+.DS_Store
+
+# Secrets and local credentials
+.env
+.secrets/
+
+# Python env / caches
+.venv/
+__pycache__/
+*.pyc
+
+# Data (user requested exclusion)
+data/
+data.zip
+
+# Generated outputs
+output/
+
+# Notebook checkpoints
+.ipynb_checkpoints/
